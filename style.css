@@ -70,7 +70,7 @@
 
  /* home section */
  .intro-section {
-     background: url("../bakery.html/images/Bakery\ image.png") center/cover no-repeat;
+     background: url("images/Bakery\ image.png") center/cover no-repeat;
      min-height: 700px;
      border-bottom: 3px solid #c5a869;
  }
@@ -112,7 +112,7 @@
 
  /* about section */
  .about-section {
-     background: url("../bakery.html/images/bakery\ BG.png") center/cover no-repeat;
+     background: url("images/bakery\ BG.png") center/cover no-repeat;
      min-height: 700px;
      border-bottom: 3px solid #c5a869;
  }
@@ -193,7 +193,7 @@
  }
 
  .menu-row {
-     background: url("../bakery.html/images/bakery\ BG.png") center/cover no-repeat;
+     background: url("images/bakery\ BG.png") center/cover no-repeat;
      padding: 25px;
      border-radius: 15px;
      min-height: 500px;
