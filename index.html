@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+    <title>Bakery WebSite</title>
+</head>
+
+<body>
+
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg bakery-nav border-bottom border-2">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#home">
+                <img src="../bakery.html/images/Bakery image.png" class="brand-logo" alt="Logo">
+                <span class="brand-name">Nuage Crémeux</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <form class="d-flex ms-lg-3 my-2">
+                    <input class="form-control rounded-pill me-2" type="search" placeholder="Search items....">
+                    <button class="btn search-btn rounded-pill">
+                        Search
+                    </button>
+                </form>
+                <a href="#menu" class="btn order-btn rounded-pill ms-lg-3">
+                    Order Now
+                </a>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- home section -->
+    <section class="intro-section px-3 px-md-4 py-5" id="home">
+        <div class="container">
+            <h1 class="intro-title mt-5">
+                The Taste of Happiness
+            </h1>
+            <div class="row align-items-center mt-4">
+                <div class="col-lg-6 col-md-7 intro-left mb-4 mb-md-0">
+                    <h3>
+                        Freshly baked treats, made with love
+                        to bring sweetness and happiness
+                        to every bite!
+                    </h3>
+                    <a href="#menu" class="btn bakery-btn mt-4">
+                        Explore Our Bakery
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section py-5" id="about">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                About Us
+            </h2>
+            <div class="row align-items-stretch g-4">
+                <div class="col-12 col-md-6">
+                    <img src="../bakery.html/images/nc bakery image.png" class="img-fluid rounded-3 shadow about-image"
+                        alt="Nuage Crémeux Bakery">
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="about-content p-4 rounded-4 h-100">
+                        <h5>Our Story</h5>
+                        <h2 class="about-title">
+                            A Little Tradition,
+                            A Lot of Happiness!
+                        </h2>
+                        <p>
+                            Welcome to Nuage Crémeux, where every treat
+                            is made with love and care. Inspired by the
+                            charm of traditional bakeries, we bring you
+                            freshly baked cakes, pastries and delicious
+                            treats to make every moment special.
+                        </p>
+                        <p>
+                            We believe happiness begins with a little
+                            sweetness and every bite tells a story
+                            of quality, warmth and love.
+                        </p>
+                        <div class="row g-3">
+                            <div class="col-6">
+                                <div class="rating-card text-center p-3 rounded-3">
+                                    <h3>4.9 ★</h3>
+                                    <p class="mb-0">Customer Rating</p>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="rating-card text-center p-3 rounded-3">
+                                    <h3>1000+</h3>
+                                    <p class="mb-0">Happy Customers</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#menu" class="btn bakery-btn mt-4">
+                            Explore Our Menu
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Menu Section -->
+    <section class="menu-section py-5" id="menu">
+        <div class="container">
+
+            <h2 class="section-title text-center mb-3">
+                Our Delicious Menu
+            </h2>
+
+            <p class="text-center mb-5">
+                Freshly baked treats made with love!
+            </p>
+
+            <!-- Row 1: Cakes & Cheesecakes -->
+            <div class="menu-row  row-one mb-4">
+                <h3 class="text-center mb-4">Cakes & Cheesecakes</h3>
+
+                <div class="row g-4">
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card menu-card h-100">
+                            <img src="../bakery.html/images/01-chocolate-cake.jpg" class="card-img-top menu-image"
+                                loading="lazy" alt="Chocolate Cake">
+                            <div class="card-body text-center">
+                                <h5>Chocolate Cake</h5>
+                                <p class="price">₹650</p>
+                                <p class="rating">★★★★★ 4.9</p>
+                                <a href="#contact" class="btn bakery-btn">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card menu-card h-100">
+                            <img src="../bakery.html/images/02-blueberry-cheesecake.jpg" class="card-img-top menu-image"
+                                loading="lazy" alt="Blueberry Cheesecake">
+                            <div class="card-body text-center">
+                                <h5>Blueberry Cheesecake</h5>
+                                <p class="price">₹250</p>
+                                <p class="rating">★★★★★ 4.9</p>
+                                <a href="#contact" class="btn bakery-btn">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card menu-card h-100">
+                            <img src="../bakery.html/images/03-red-velvet-cake.jpg" class="card-img-top menu-image"
+                                loading="lazy" alt="Red Velvet Cake">
+                            <div class="card-body text-center">
+                                <h5>Red Velvet Cake</h5>
+                                <p class="price">₹250</p>
+                                <p class="rating">★★★★★ 4.9</p>
+                                <a href="#contact" class="btn bakery-btn">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card menu-card h-100">
+                            <img src="../bakery.html/images/04-chocolate-brownie.jpg" class="card-img-top menu-image"
+                                loading="lazy" alt="Chocolate Brownie">
+                            <div class="card-body text-center">
+                                <h5>Chocolate Brownie</h5>
+                                <p class="price">₹150</p>
+                                <p class="rating">★★★★★ 4.8</p>
+                                <a href="#contact" class="btn bakery-btn">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Row 2: Pastries & Tarts -->
+            <div class="menu-row row-two mb-4">
+                <h3 class="text-center mb-4">Pastries & Tarts</h3>
+
+                <div class="row g-4">
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card menu-card h-100">
+                            <img src="../bakery.html/images/05-strawberry-pastry.jpg" class="card-img-top menu-image"
+                                loading="lazy" alt="Strawberry Pastry">
+                            <div class="card-body text-center">
+                                <h5>Strawberry Pastry</h5>
+                                <p class="price">₹350</p>
+                                <p class="rating">★★★★★ 4.8</p>
+                                <a href="#contact" class="btn bakery-btn">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card menu-card h-100">
+                            <img src="../bakery.html/images/06-fruit-tart.jpg" class="card-img-top menu-image"
+                                loading="lazy" alt="Fruit Tart">
+                            <div class="card-body text-center">
+                                <h5>Fruit Tart</h5>
+                                <p class="price">₹450</p>
+                                <p class="rating">★★★★★ 4.8</p>
+                                <a href="#contact" class="btn bakery-btn">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card menu-card h-100">
+                            <img src="../bakery.html/images/07-french-macarons.jpg" class="card-img-top menu-image"
+                                loading="lazy" alt="French Macarons">
+                            <div class="card-body text-center">
+                                <h5>French Macarons</h5>
+                                <p class="price">₹200</p>
+                                <p class="rating">★★★★★ 4.9</p>
+                                <a href="#contact" class="btn bakery-btn">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card menu-card h-100">
+                            <img src="../bakery.html/images/08-vanilla-cream-puff.jpg" class="card-img-top menu-image"
+                                loading="lazy" alt="Vanilla Cream Puff">
+                            <div class="card-body text-center">
+                                <h5>Vanilla Cream Puff</h5>
+                                <p class="price">₹150</p>
+                                <p class="rating">★★★★★ 4.8</p>
+                                <a href="#contact" class="btn bakery-btn">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Row 3: Breads & Breakfast -->
+            <div class="menu-row row-three mb-4">
+                <h3 class="text-center mb-4">Breads & Breakfast</h3>
+
+                <div class="row g-4">
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card menu-card h-100">
+                            <img src="../bakery.html/images/09-butter-croissant.jpg" class="card-img-top menu-image"
+                                loading="lazy" alt="Butter Croissant">
+                            <div class="card-body text-center">
+                                <h5>Butter Croissant</h5>
+                                <p class="price">₹400</p>
+                                <p class="rating">★★★★★ 4.7</p>
+                                <a href="#contact" class="btn bakery-btn">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card menu-card h-100">
+                            <img src="../bakery.html/images/10-cinnamon-roll.jpg" class="card-img-top menu-image"
+                                loading="lazy" alt="Cinnamon Roll">
+                            <div class="card-body text-center">
+                                <h5>Cinnamon Roll</h5>
+                                <p class="price">₹250</p>
+                                <p class="rating">★★★★★ 4.7</p>
+                                <a href="#contact" class="btn bakery-btn">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card menu-card h-100">
+                            <img src="../bakery.html/images/11-chocolate-waffle.jpg" class="card-img-top menu-image"
+                                loading="lazy" alt="Chocolate Waffle">
+                            <div class="card-body text-center">
+                                <h5>Chocolate Waffle</h5>
+                                <p class="price">₹350</p>
+                                <p class="rating">★★★★★ 4.8</p>
+                                <a href="#contact" class="btn bakery-btn">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card menu-card h-100">
+                            <img src="../bakery.html/images/12-cheese-bun.jpg" class="card-img-top menu-image"
+                                loading="lazy" alt="Cheese Bun">
+                            <div class="card-body text-center">
+                                <h5>Cheese Bun</h5>
+                                <p class="price">₹150</p>
+                                <p class="rating">★★★★★ 4.9</p>
+                                <a href="#contact" class="btn bakery-btn">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Row 4: Sweet Treats -->
+            <div class="menu-row row-four">
+                <h3 class="text-center mb-4">Sweet Treats</h3>
+
+                <div class="row g-4">
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card menu-card h-100">
+                            <img src="../bakery.html/images/13-chocolate-donut.jpg" class="card-img-top menu-image"
+                                loading="lazy" alt="Chocolate Donut">
+                            <div class="card-body text-center">
+                                <h5>Chocolate Donut</h5>
+                                <p class="price">₹250</p>
+                                <p class="rating">★★★★★ 4.8</p>
+                                <a href="#contact" class="btn bakery-btn">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card menu-card h-100">
+                            <img src="../bakery.html/images/14-blueberry-muffin.jpg" class="card-img-top menu-image"
+                                loading="lazy" alt="Blueberry Muffin">
+                            <div class="card-body text-center">
+                                <h5>Blueberry Muffin</h5>
+                                <p class="price">₹200</p>
+                                <p class="rating">★★★★★ 4.7</p>
+                                <a href="#contact" class="btn bakery-btn">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card menu-card h-100">
+                            <img src="../bakery.html/images/15-choco-chip-cookies.jpg" class="card-img-top menu-image"
+                                loading="lazy" alt="Choco Chip Cookies">
+                            <div class="card-body text-center">
+                                <h5>Choco Chip Cookies</h5>
+                                <p class="price">₹150</p>
+                                <p class="rating">★★★★★ 4.7</p>
+                                <a href="#contact" class="btn bakery-btn">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card menu-card h-100">
+                            <img src="../bakery.html/images/16-vanilla-cupcake.jpg" class="card-img-top menu-image"
+                                loading="lazy" alt="Vanilla Cupcake">
+                            <div class="card-body text-center">
+                                <h5>Vanilla Cupcake</h5>
+                                <p class="price">₹100</p>
+                                <p class="rating">★★★★★ 4.9</p>
+                                <a href="#contact" class="btn bakery-btn">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- contact and footer -->
+    <div class="last-page">
+        <section class="py-5" id="contact">
+            <div class="container">
+                <h2 class="section-title text-center">Contact Us</h2>
+                <p class="text-center mb-4">We'd love to hear from you!</p>
+                <div class="row g-4">
+                    <div class="col-md-5">
+                        <div class="contact-box fade-left p-4 h-100">
+                            <h3>Get In Touch</h3>
+                            <p><b>Address:</b><br>Itali, Your City</p>
+                            <p><b>Phone:</b><br>+91 9876543210</p>
+                            <p><b>Email:</b><br>arjundas1562@gamil.com</p>
+                            <p><b>Opening Hours:</b><br>Monday - Sunday, 9 AM - 9 PM</p>
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="contact-box fade-right p-4 h-100">
+                            <h3>Send Us a Message</h3>
+                            <form>
+                                <input class="form-control my-3" type="text" placeholder="Your Name" required>
+                                <input class="form-control my-3" type="email" placeholder="Your Email" required>
+                                <input class="form-control my-3" type="text" placeholder="Subject">
+                                <textarea class="form-control my-3" rows="4" placeholder="Your Message"
+                                    required></textarea>
+                                <button class="btn bakery-btn" type="submit">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="bakery-footer py-2">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <h5 class="footer-title">Nuage Crémeux</h5>
+                        <p class="mb-1">Taste of happiness, freshly baked treats made with love.</p>
+                    </div>
+                    <div class="col-md-4 text-center">
+                        <h5 class="footer-title">Quick Links</h5>
+                        <div class="d-flex flex-wrap gap-4">
+                            <a href="#home">Home</a>
+                            <a href="#about">About Us</a>
+                            <a href="#menu">Our Menu</a>
+                            <a href="#contact">Contact</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <h5 class="footer-title">Contact Information</h5>
+                        <p class="mb-1">Phone: +91 9876543210</p>
+                        <p class="mb-1">Email:arjundas1562@gamil.com </p>
+                        <p class="mb-1">Opening Hours: 9 AM - 9 PM</p>
+                    </div>
+                </div>
+                <hr class="my-2">
+                <p class="text-center mb-0">&copy; 2026 Nuage Crémeux. All Rights Reserved.</p>
+            </div>
+        </footer>
+
+
+</body>
+
+</html>
